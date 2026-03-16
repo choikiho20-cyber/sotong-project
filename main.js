@@ -2,6 +2,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const numbersDisplay = document.getElementById('numbers-display');
     const generateBtn = document.getElementById('generate-btn');
     const historyList = document.getElementById('history-list');
+    const themeToggle = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Load theme from local storage
+    const currentTheme = localStorage.getItem('theme');
+    if (currentTheme) {
+        body.classList.add(currentTheme);
+    }
+
+    themeToggle.addEventListener('click', () => {
+        if (body.classList.contains('dark-mode')) {
+            body.classList.remove('dark-mode');
+            localStorage.setItem('theme', 'light-mode');
+        } else {
+            body.classList.add('dark-mode');
+            localStorage.setItem('theme', 'dark-mode');
+        }
+    });
 
     const generateLottoNumbers = () => {
         const numbers = new Set();
