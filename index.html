@@ -1,14 +1,39 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
-</head>
-<body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로또 번호 생성기</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head><body>
+    <main class="container">
+        <header class="app-header">
+            <h1>행운의 로또</h1>
+            <p class="subtitle">매일 생성되는 행운!</p>
+        </header>
+
+        <section class="generator-section">
+            <div id="numbers-display" class="numbers-display">
+                <!-- Numbers will be injected here by JS -->
+            </div>
+            <button id="generate-btn" class="generate-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 16-4 4 4 4M10 20H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path d="M18 12h4v4h-4v-4Z"/></svg>
+                <span>새 번호 생성</span>
+            </button>
+        </section>
+
+        <section class="history-section">
+            <h2>생성 내역</h2>
+            <div class="history-container">
+                <ul id="history-list">
+                    <!-- History will be injected here by JS -->
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
 </body>
 </html>

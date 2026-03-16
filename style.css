@@ -1,1 +1,179 @@
-/* Add styles here */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212;
+    color: #E0E0E0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: radial-gradient(circle at top right, rgba(121, 68, 154, 0.2) 0%, transparent 50%),
+                      radial-gradient(circle at bottom left, rgba(52, 93, 167, 0.2) 0%, transparent 50%);
+    background-attachment: fixed;
+}
+
+.container {
+    background: rgba(30, 30, 30, 0.8);
+    padding: 2.5rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.app-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0;
+    background: -webkit-linear-gradient(45deg, #8A2BE2, #4169E1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.app-header .subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #B0B0B0;
+    margin-bottom: 2rem;
+}
+
+.numbers-display {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.number-circle {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.generate-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    background-color: #8A2BE2;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(138, 43, 226, 0.4);
+}
+
+.generate-button:hover {
+    background-color: #9932CC;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(138, 43, 226, 0.6);
+}
+
+.generate-button:active {
+    transform: translateY(-1px);
+}
+
+.history-section h2 {
+    font-size: 1.8rem;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.history-container {
+    max-height: 200px;
+    overflow-y: auto;
+    padding-right: 15px; /* for scrollbar */
+}
+
+#history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.8rem 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.history-numbers .number-circle-small {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-left: 0.5rem;
+    color: #fff;
+}
+
+/* Scrollbar Styling */
+.history-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.history-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.history-container::-webkit-scrollbar-thumb {
+  background: #8A2BE2;
+  border-radius: 10px;
+}
+
+.history-container::-webkit-scrollbar-thumb:hover {
+  background: #9932CC;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .container {
+        padding: 2rem 1.5rem;
+    }
+
+    .app-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .numbers-display {
+        gap: 0.5rem;
+    }
+
+    .number-circle {
+        width: 45px;
+        height: 45px;
+        font-size: 1.5rem;
+    }
+
+    .generate-button {
+        padding: 0.8rem 1.8rem;
+        font-size: 1rem;
+    }
+}
